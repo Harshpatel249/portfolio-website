@@ -83,7 +83,7 @@ export const About = () => (
           <a className="text-link" href={Details.link[1]} target="_blank" rel="noreferrer">
             Shift-Redbrick
           </a>
-          . Now I consult at{" "}
+          . Now I’m a Solutions Architect at{" "}
           <a className="text-link" href={Details.link[0]} target="_blank" rel="noreferrer">
             Psyncopate Technologies
           </a>
