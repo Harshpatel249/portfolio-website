@@ -7,10 +7,10 @@ import { About, Experience, Education, Projects, Contact } from "../components/s
 const IndexPage = () => (
   <Layout>
     <Helmet htmlAttributes={{ lang: "en" }}>
-      <title>Harsh Patel · Consulting Engineer</title>
+      <title>Harsh Patel · Solutions Architect</title>
       <meta
         name="description"
-        content="Harsh Patel is a full-stack developer and consulting engineer at Psyncopate Technologies. Experience, education and projects."
+        content="Harsh Patel is a full-stack developer and solutions architect at Psyncopate Technologies. Experience, education and projects."
       />
       <meta name="theme-color" content="#131211" />
       <link rel="preload" href="/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />

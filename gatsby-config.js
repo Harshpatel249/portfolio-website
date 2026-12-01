@@ -1,7 +1,7 @@
 module.exports = {
   siteMetadata: {
     title: `Harsh Patel`,
-    description: `Harsh Patel: full-stack developer and consulting engineer.`,
+    description: `Harsh Patel: full-stack developer and solutions architect.`,
     author: `Harsh Patel`,
     siteUrl: `https://gatsbystarterdefaultsource.gatsbyjs.io/`,
   },

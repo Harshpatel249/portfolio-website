@@ -10,10 +10,10 @@ web
 Primarily Harsh himself: this is a personal home on the web, not a job-hunting funnel. Secondary visitors are whoever follows a link to it (colleagues, peers, the occasional recruiter or client) wanting to know who Harsh is and what he has made. The site states he is not looking for opportunities.
 
 ## Product Purpose
-A single-page personal site for Harsh Patel, a full-stack developer currently working as a consulting engineer (Psyncopate Technologies, Feb 2025 – present). It records who he is, where he has worked, what he studied, and what he has built, and leaves an open door by email. Success: a visitor leaves with a clear, specific picture of Harsh and his work, and the site feels like his own rather than a template.
+A single-page personal site for Harsh Patel, a full-stack developer currently a Solutions Architect at Psyncopate Technologies (with the firm since Feb 2025). It records who he is, where he has worked, what he studied, and what he has built, and leaves an open door by email. Success: a visitor leaves with a clear, specific picture of Harsh and his work, and the site feels like his own rather than a template.
 
 ## Positioning
-Harsh's own trajectory: high-school fascination with ethical hackers → B.Tech ICT at Ahmedabad University → industry work (Quicko, Shift-Redbrick) → Master of Applied Computer Science at Dalhousie → consulting on Kafka event streaming and TIBCO-to-microservices migration. Eleven personal/academic projects spanning web, serverless, Flutter, ML, a Java platformer and a C minesweeper. Plays video games for fun.
+Harsh's own trajectory: high-school fascination with ethical hackers → B.Tech ICT at Ahmedabad University → industry work (Quicko, Shift-Redbrick) → Master of Applied Computer Science at Dalhousie → Solutions Architect at Psyncopate (Kafka event streaming, TIBCO-to-microservices migration). Eleven personal/academic projects spanning web, serverless, Flutter, ML, a Java platformer and a C minesweeper. Plays video games for fun.
 
 ## Capabilities and Constraints
 - Stack: Gatsby 4, React 18, Tailwind 3. Single route (`src/pages/index.js`). Content lives in `src/assets/details.json`; components read from it.
