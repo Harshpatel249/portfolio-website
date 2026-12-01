@@ -1,8 +1,8 @@
 module.exports = {
   siteMetadata: {
-    title: `Gatsby Default Starter`,
-    description: `Kick off your next, great Gatsby project with this default starter. This barebones starter ships with the main Gatsby configuration files you might need.`,
-    author: `@gatsbyjs`,
+    title: `Harsh Patel`,
+    description: `Harsh Patel: full-stack developer and solutions architect.`,
+    author: `Harsh Patel`,
     siteUrl: `https://gatsbystarterdefaultsource.gatsbyjs.io/`,
   },
   plugins: [
@@ -45,13 +45,13 @@ module.exports = {
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: `gatsby-starter-default`,
-        short_name: `starter`,
+        name: `Harsh Patel`,
+        short_name: `Harsh Patel`,
         start_url: `/`,
-        background_color: `#663399`,
+        background_color: `#131211`,
         // This will impact how browsers show your PWA/website
         // https://css-tricks.com/meta-theme-color-and-trickery/
-        // theme_color: `#663399`,
+        theme_color: `#131211`,
         display: `minimal-ui`,
         icon: `src/images/me_web_2.png`, // This path is relative to the root of the site.
       },

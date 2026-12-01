@@ -6,17 +6,20 @@ module.exports = {
   ],
   theme: {
     extend: {
-      textColor: theme => ({
-        ...theme("colors"),
-        "navy-900": "#0A192F",
-        "navy-600": "#112240",
-        "navy-200": "#233554",
-        "custom-slate-900": "#8892B0",
-        "custom-slate-600": "#A8B2D1",
-        "custom-slate-200": "#A8B2D1",
-        "white-blue": "#E6F1FF",
-        "custom-green-500": "#64FFDA",
-      }),
+      colors: {
+        bg: "var(--bg)",
+        surface: "var(--surface)",
+        "surface-2": "var(--surface-2)",
+        line: "var(--line)",
+        ink: "var(--ink)",
+        muted: "var(--muted)",
+        faint: "var(--faint)",
+        accent: "var(--accent)",
+        "accent-ink": "var(--accent-ink)",
+      },
+      maxWidth: {
+        page: "75rem",
+      },
     },
   },
   plugins: [],
