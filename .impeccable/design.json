@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T23:30:00Z",
+  "title": "Design System: Harsh Patel",
+  "extensions": {
+    "colorMeta": {
+      "graphite": { "role": "neutral", "displayName": "Graphite", "canonical": "#131211", "cssVar": "--bg", "tonalRamp": ["#0b0a0a", "#131211", "#1b1a18", "#232120", "#2c2a27", "#3a3733", "#8d887f", "#edebe7"] },
+      "graphite-raised": { "role": "neutral", "displayName": "Graphite Raised", "canonical": "#1b1a18", "cssVar": "--surface", "tonalRamp": ["#0b0a0a", "#131211", "#1b1a18", "#232120", "#2c2a27", "#3a3733", "#8d887f", "#edebe7"] },
+      "graphite-high": { "role": "neutral", "displayName": "Graphite High", "canonical": "#232120", "cssVar": "--surface-2", "tonalRamp": ["#0b0a0a", "#131211", "#1b1a18", "#232120", "#2c2a27", "#3a3733", "#8d887f", "#edebe7"] },
+      "hairline": { "role": "neutral", "displayName": "Hairline", "canonical": "#2c2a27", "cssVar": "--line", "tonalRamp": ["#0b0a0a", "#131211", "#1b1a18", "#232120", "#2c2a27", "#3a3733", "#8d887f", "#edebe7"] },
+      "bone": { "role": "neutral", "displayName": "Bone", "canonical": "#edebe7", "cssVar": "--ink", "tonalRamp": ["#2c2a27", "#4a4742", "#6b6760", "#8d887f", "#aaa69f", "#c9c6c0", "#edebe7", "#f7f6f3"] },
+      "stone": { "role": "neutral", "displayName": "Stone", "canonical": "#aaa69f", "cssVar": "--muted", "tonalRamp": ["#2c2a27", "#4a4742", "#6b6760", "#8d887f", "#aaa69f", "#c9c6c0", "#edebe7", "#f7f6f3"] },
+      "ash": { "role": "neutral", "displayName": "Ash", "canonical": "#8d887f", "cssVar": "--faint", "tonalRamp": ["#2c2a27", "#4a4742", "#6b6760", "#8d887f", "#aaa69f", "#c9c6c0", "#edebe7", "#f7f6f3"] },
+      "lamp-amber": { "role": "primary", "displayName": "Lamp Amber", "canonical": "#f2b75b", "cssVar": "--accent", "tonalRamp": ["#1a1206", "#4a3210", "#7a5419", "#a87524", "#d39a3e", "#f2b75b", "#f6c87d", "#fbe6c3"] },
+      "lamp-amber-bright": { "role": "primary", "displayName": "Lamp Amber Bright", "canonical": "#f6c87d", "tonalRamp": ["#1a1206", "#4a3210", "#7a5419", "#a87524", "#d39a3e", "#f2b75b", "#f6c87d", "#fbe6c3"] },
+      "amber-ink": { "role": "primary", "displayName": "Amber Ink", "canonical": "#1a1206", "cssVar": "--accent-ink", "tonalRamp": ["#1a1206", "#4a3210", "#7a5419", "#a87524", "#d39a3e", "#f2b75b", "#f6c87d", "#fbe6c3"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The name in the identity column, once per page; 2.75rem below 640px." },
+      "headline": { "displayName": "Headline", "purpose": "The contact statement, capped at 40ch; 1.25rem on mobile." },
+      "title": { "displayName": "Title", "purpose": "The role line under the name; 1.125rem on mobile." },
+      "row-title": { "displayName": "Row Title", "purpose": "Company/role, project and school names in record rows." },
+      "body": { "displayName": "Body", "purpose": "About prose and default text." },
+      "body-sm": { "displayName": "Body Small", "purpose": "Bullets, project descriptions (max 60ch), degree names, tech list." },
+      "label": { "displayName": "Label", "purpose": "Uppercase section headings and nav labels." },
+      "data": { "displayName": "Data", "purpose": "Date ranges in Fragment Mono with tabular numerals." },
+      "tag": { "displayName": "Tag", "purpose": "Stack tags inside pills." }
+    },
+    "shadows": [],
+    "surfaces": [
+      { "name": "sticky-section-label", "value": "background: rgba(19,18,17,0.84); backdrop-filter: blur(12px)", "purpose": "Mobile-only sticky section label bar; the one translucent layer." },
+      { "name": "accent-wash", "value": "rgba(242,183,91,0.10)", "purpose": "Declared as --accent-wash; not currently used by any component." }
+    ],
+    "focus": [
+      { "name": "focus-ring", "value": "outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px", "purpose": "Every :focus-visible element." },
+      { "name": "row-focus-ring", "value": "outline: 2px solid var(--accent); outline-offset: 2px on the row's stretched ::after (12px radius)", "purpose": "Keyboard focus on a record row draws around the whole row." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "The single easing curve for every transition and the entrance (--ease-out)." },
+      { "name": "link", "value": "160ms", "purpose": "Inline text-link color and underline." },
+      { "name": "control", "value": "200ms", "purpose": "Buttons and icon buttons." },
+      { "name": "row", "value": "220ms", "purpose": "Row tint, title color, arrow nudge, sibling dim." },
+      { "name": "nav", "value": "260ms", "purpose": "Nav line width and color, label color." },
+      { "name": "rise", "value": "620ms, translateY(10px) + fade, 50ms stagger", "purpose": "One load-in of the identity column; removed under reduced motion and for automated captures." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "lg", "value": "1024px", "purpose": "Two-column sticky layout and scroll-spy nav switch on." }
+    ],
+    "layout": {
+      "container": "75rem",
+      "gutters": ["24px", "48px (sm)", "64px (lg)"],
+      "identityColumn": "44%, sticky, full viewport height (lg)",
+      "recordColumn": "52% (lg)",
+      "dateColumn": "9.5rem"
+    }
+  },
+  "components": [
+    {
+      "name": "Email Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one filled amber action, in Contact.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/></svg>Email Harsh</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 10px; border-radius: 999px; background: var(--accent, #f2b75b); color: var(--accent-ink, #1a1206); padding: 12px 24px; font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 0.875rem; font-weight: 600; text-decoration: none; transition: background-color 200ms cubic-bezier(0.16,1,0.3,1), transform 200ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-primary:hover { background: #f6c87d; } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--accent, #f2b75b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Resume Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Amber outline pill that fills on hover; the identity column's action.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M10 13h4M10 17h4\"/></svg>Resume<svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg></a>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; border: 1px solid rgba(242,183,91,0.55); background: transparent; color: var(--accent, #f2b75b); padding: 10px 20px; font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 0.875rem; font-weight: 600; text-decoration: none; transition: background-color 200ms, color 200ms; } .ds-btn-outline:hover { background: var(--accent, #f2b75b); color: var(--accent-ink, #1a1206); } .ds-btn-outline:focus-visible { outline: 2px solid var(--accent, #f2b75b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Social Icon Button",
+      "kind": "button",
+      "refersTo": "icon-button",
+      "description": "40px round icon target with a tonal hover.",
+      "html": "<a class=\"ds-icon-btn\" href=\"#\" aria-label=\"GitHub\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4\"/><path d=\"M9 18c-4.51 2-5-2-7-2\"/></svg></a>",
+      "css": ".ds-icon-btn { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 999px; color: var(--muted, #aaa69f); transition: background-color 200ms, color 200ms; } .ds-icon-btn:hover { background: var(--surface, #1b1a18); color: var(--ink, #edebe7); } .ds-icon-btn:focus-visible { outline: 2px solid var(--accent, #f2b75b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Stack Tag",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Static mono pill naming a technology.",
+      "html": "<ul class=\"ds-tags\"><li class=\"ds-tag\">React</li><li class=\"ds-tag\">AWS Lambda</li><li class=\"ds-tag\">Flutter</li></ul>",
+      "css": ".ds-tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; } .ds-tag { display: inline-flex; align-items: center; border-radius: 999px; background: var(--surface-2, #232120); color: var(--muted, #aaa69f); font-family: 'Fragment Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.6875rem; line-height: 1.25rem; padding: 1px 10px; }"
+    },
+    {
+      "name": "Record Row",
+      "kind": "card",
+      "refersTo": "record-row",
+      "description": "Signature unit: dated, hairline-divided row whose whole surface is the link; tints, ambers its title and nudges its arrow on hover.",
+      "html": "<ol class=\"ds-rows\"><li class=\"ds-row\"><p class=\"ds-date\">Feb 2025 – Present</p><div><h3 class=\"ds-row-h\"><a class=\"ds-row-link\" href=\"#\">Consulting Engineer · Example Co.<svg class=\"ds-arrow\" viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg></a></h3><p class=\"ds-row-body\">One line of what the role involved.</p></div></li><li class=\"ds-row\"><p class=\"ds-date\">Jan 2023 – Aug 2024</p><div><h3 class=\"ds-row-h\"><a class=\"ds-row-link\" href=\"#\">Developer · Another Co.<svg class=\"ds-arrow\" viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg></a></h3><p class=\"ds-row-body\">One line of what the role involved.</p></div></li></ol>",
+      "css": ".ds-rows { list-style: none; margin: 0; padding: 0; background: var(--bg, #131211); } .ds-row { position: relative; display: grid; grid-template-columns: 9.5rem 1fr; gap: 24px; padding: 24px; border-radius: 12px; color: var(--muted, #aaa69f); font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; transition: background-color 220ms cubic-bezier(0.16,1,0.3,1), opacity 220ms cubic-bezier(0.16,1,0.3,1); } .ds-row + .ds-row { border-top: 1px solid var(--line, #2c2a27); } .ds-date { margin: 0; padding-top: 0.2rem; font-family: 'Fragment Mono', ui-monospace, monospace; font-size: 0.75rem; line-height: 1.25rem; color: var(--faint, #8d887f); font-variant-numeric: tabular-nums; white-space: nowrap; } .ds-row-h { margin: 0; font-size: 1rem; font-weight: 600; line-height: 1.375; color: var(--ink, #edebe7); } .ds-row-link { color: inherit; text-decoration: none; transition: color 220ms cubic-bezier(0.16,1,0.3,1); } .ds-row-link::after { content: ''; position: absolute; inset: 0; border-radius: 12px; } .ds-arrow { margin-left: 6px; vertical-align: -2px; transition: transform 220ms cubic-bezier(0.16,1,0.3,1); } .ds-row-body { margin: 8px 0 0; font-size: 0.9375rem; line-height: 1.625; } .ds-row:hover { background: var(--surface, #1b1a18); } .ds-row:hover .ds-row-link { color: var(--accent, #f2b75b); } .ds-row:hover .ds-arrow { transform: translate(2px, -2px); } .ds-rows:hover .ds-row:not(:hover) { opacity: 0.55; } .ds-row-link:focus-visible { outline: none; color: var(--accent, #f2b75b); } .ds-row-link:focus-visible::after { outline: 2px solid var(--accent, #f2b75b); outline-offset: 2px; }"
+    },
+    {
+      "name": "Scroll-spy Nav",
+      "kind": "nav",
+      "refersTo": "nav-item",
+      "description": "Section nav whose indicator line grows on hover and turns amber for the active section.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-item\" aria-current=\"true\" href=\"#\"><span class=\"ds-nav-line\"></span><span class=\"ds-nav-label\">About</span></a><a class=\"ds-nav-item\" href=\"#\"><span class=\"ds-nav-line\"></span><span class=\"ds-nav-label\">Experience</span></a><a class=\"ds-nav-item\" href=\"#\"><span class=\"ds-nav-line\"></span><span class=\"ds-nav-label\">Projects</span></a></nav>",
+      "css": ".ds-nav { display: flex; flex-direction: column; gap: 4px; background: var(--bg, #131211); padding: 8px 0; } .ds-nav-item { display: flex; align-items: center; gap: 16px; padding: 10px 0; text-decoration: none; } .ds-nav-line { width: 2rem; height: 1px; background: var(--faint, #8d887f); transition: width 260ms cubic-bezier(0.16,1,0.3,1), background-color 260ms cubic-bezier(0.16,1,0.3,1); } .ds-nav-label { font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--faint, #8d887f); transition: color 260ms cubic-bezier(0.16,1,0.3,1); } .ds-nav-item:hover .ds-nav-line, .ds-nav-item:focus-visible .ds-nav-line, .ds-nav-item[aria-current='true'] .ds-nav-line { width: 4rem; background: var(--ink, #edebe7); } .ds-nav-item:hover .ds-nav-label, .ds-nav-item:focus-visible .ds-nav-label, .ds-nav-item[aria-current='true'] .ds-nav-label { color: var(--ink, #edebe7); } .ds-nav-item[aria-current='true'] .ds-nav-line { background: var(--accent, #f2b75b); } .ds-nav-item:focus-visible { outline: 2px solid var(--accent, #f2b75b); outline-offset: 3px; border-radius: 4px; }"
+    },
+    {
+      "name": "Inline Text Link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Bone prose link with an amber hairline underline that goes fully amber on hover.",
+      "html": "<p class=\"ds-prose\">Now I consult at <a class=\"ds-text-link\" href=\"#\">Example Co.</a>, working on event streaming.</p>",
+      "css": ".ds-prose { font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 1rem; line-height: 1.65; color: var(--muted, #aaa69f); } .ds-text-link { color: var(--ink, #edebe7); font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; text-decoration-color: rgba(242,183,91,0.45); transition: color 160ms cubic-bezier(0.16,1,0.3,1), text-decoration-color 160ms cubic-bezier(0.16,1,0.3,1); } .ds-text-link:hover { color: var(--accent, #f2b75b); text-decoration-color: var(--accent, #f2b75b); } .ds-text-link:focus-visible { outline: 2px solid var(--accent, #f2b75b); outline-offset: 3px; border-radius: 4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Graphite Logbook",
+    "overview": "A developer's record kept in a warm, dim room: graphite paper, bone-white ink, one amber lamp. The system is the category-standard developer portfolio played straight and finished carefully. A fixed identity column (name, role, one-line about, section nav, resume and socials) sits beside a scrolling record of about, experience, education, projects and contact. Convention is the commitment; craft is the point of view. The interface recedes so the person and the work lead.\n\nDensity is calm and readable, not sparse: prose at 16px with generous 1.65 leading, rows separated by hairlines rather than boxed into cards, and large vertical breathing room between sections (96 to 128px). Depth is tonal, never cast. Motion is one orchestrated load-in of the identity column, then only state transitions, all on a single ease-out curve and all off under reduced motion.\n\nThis world deliberately replaces the site's former navy/teal look, and it refuses the centred-hero-plus-card-grid template.",
+    "keyCharacteristics": [
+      "Warm graphite ground (not navy, not pure black) with off-white ink in two quiet greys.",
+      "One amber accent, rationed to links, the active nav line, focus, the primary Email button and the period after the name.",
+      "Schibsted Grotesk for everything readable; Fragment Mono only for data (dates, stack tags).",
+      "Hairline-divided rows, not cards; a row lights up as a whole on hover.",
+      "A scroll-spy nav whose indicator line grows and turns amber for the active section.",
+      "One authored SVG icon family on a 24px grid with a 1.5px round stroke."
+    ],
+    "rules": [
+      { "name": "The One Lamp Rule", "body": "Amber is the only hue on the page and it marks only things you can act on or where you are (links, active nav, focus, the Email button) plus the single period after the name. Never use it for decoration, section backgrounds, icons at rest or headings.", "section": "colors" },
+      { "name": "The Warm Grey Rule", "body": "Every neutral is warm (hue toward yellow-brown). Do not introduce cool slate, navy or pure #000/#fff.", "section": "colors" },
+      { "name": "The Data-Not-Costume Rule", "body": "Fragment Mono is reserved for dates and stack tags. Never set prose, headings, buttons or nav in mono to signal \"developer\".", "section": "typography" },
+      { "name": "The Single Display Rule", "body": "Only the name gets display size and negative tracking. Sections are introduced by small uppercase labels, not by large headings.", "section": "typography" },
+      { "name": "The Rows-Not-Cards Rule", "body": "Lists of work, degrees and projects are hairline-divided rows on the page ground. Do not box them in bordered or shadowed cards.", "section": "layout" },
+      { "name": "The Tonal Lift Rule", "body": "A surface rises by lightening one graphite step, never by casting a shadow. Hover tints use Graphite Raised; pills use Graphite High.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep the ground Graphite and lift surfaces only by one tonal step (Graphite Raised for hover, Graphite High for pills).",
+      "Do ration Lamp Amber to links, the active nav line, focus rings, the single filled Email button and the period after the name.",
+      "Do set dates and stack tags in Fragment Mono with tabular numerals, using the one compact range format (\"Jan 2023 – Aug 2024\").",
+      "Do present repeated items as hairline-divided rows whose whole surface is the link, with an up-right arrow glued to the title's last word.",
+      "Do use the authored 24px, 1.5px-stroke icon family in currentColor for any new icon.",
+      "Do run every transition on the one ease-out curve and remove it under reduced motion.",
+      "Do keep a visible 2px amber focus ring with 3px offset on every interactive element."
+    ],
+    "donts": [
+      "Don't return to the navy/teal palette or use cool slate, navy or pure black/white neutrals.",
+      "Don't add box shadows, glows or gradients; depth is tonal.",
+      "Don't wrap experience, education or projects in bordered or shadowed cards.",
+      "Don't use a centred hero with a card grid.",
+      "Don't set prose, headings or buttons in monospace.",
+      "Don't introduce a second accent hue or use amber decoratively.",
+      "Don't add a second filled amber button to a view; the Email button is the one primary action."
+    ]
+  }
+}

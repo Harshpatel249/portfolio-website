@@ -1,3 +1,271 @@
+/* Self-hosted variable fonts (fetched with impeccable font-fetch). */
+@font-face {
+  font-family: "Schibsted Grotesk";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("/fonts/schibsted-grotesk-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Schibsted Grotesk";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("/fonts/schibsted-grotesk-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Fragment Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/fragment-mono-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Fragment Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/fragment-mono-400-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  :root {
+    /* Warm graphite ground, off-white ink, one amber accent. */
+    --bg: #131211;
+    --surface: #1b1a18;
+    --surface-2: #232120;
+    --line: #2c2a27;
+    --ink: #edebe7;
+    --muted: #aaa69f;
+    --faint: #8d887f;
+    --accent: #f2b75b;
+    --accent-ink: #1a1206;
+    --accent-wash: rgba(242, 183, 91, 0.1);
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    color-scheme: dark;
+  }
+
+  html {
+    background: var(--bg);
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--muted);
+    font-family: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+    font-size: 1rem;
+    line-height: 1.65;
+    font-feature-settings: "ss01";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    caret-color: var(--accent);
+    scrollbar-color: var(--line) var(--bg);
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--bg);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--line);
+    border-radius: 999px;
+    border: 2px solid var(--bg);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3a3733;
+  }
+
+  h1,
+  h2,
+  h3 {
+    color: var(--ink);
+    text-wrap: balance;
+  }
+
+  a {
+    text-underline-offset: 0.22em;
+    text-decoration-thickness: 1px;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  .mono {
+    font-family: "Fragment Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0;
+  }
+
+  /* Inline prose link: quiet ink, amber on hover/focus. */
+  .text-link {
+    color: var(--ink);
+    font-weight: 500;
+    text-decoration-line: underline;
+    text-decoration-color: rgba(242, 183, 91, 0.45);
+    transition: color 160ms var(--ease-out), text-decoration-color 160ms var(--ease-out);
+  }
+  .text-link:hover {
+    color: var(--accent);
+    text-decoration-color: var(--accent);
+  }
+
+  /* Rows: experience and projects. The title link stretches over the row. */
+  .row {
+    position: relative;
+    border-radius: 0.75rem;
+    transition: background-color 220ms var(--ease-out), opacity 220ms var(--ease-out);
+  }
+  /* Straight hairline between rows, inset to the text edges like Education's rules. */
+  .row + .row::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 1rem;
+    right: 1rem;
+    height: 1px;
+    background: var(--line);
+    transition: opacity 220ms var(--ease-out);
+  }
+  @media (min-width: 640px) {
+    .row + .row::before {
+      left: 1.5rem;
+      right: 1.5rem;
+    }
+  }
+  .row:has(.row-link):hover::before,
+  .row:has(.row-link):hover + .row::before {
+    opacity: 0;
+  }
+  .row-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 0.75rem;
+  }
+  .row-link:focus-visible {
+    outline: none;
+  }
+  .row-link:focus-visible::after {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .row .row-title {
+    transition: color 220ms var(--ease-out);
+  }
+  .row .row-arrow {
+    transition: transform 220ms var(--ease-out);
+  }
+  .row:has(.row-link):hover,
+  .row:has(.row-link:focus-visible) {
+    background: var(--surface);
+  }
+  .row:has(.row-link):hover .row-title,
+  .row:has(.row-link:focus-visible) .row-title {
+    color: var(--accent);
+  }
+  .row:has(.row-link):hover .row-arrow,
+  .row:has(.row-link:focus-visible) .row-arrow {
+    transform: translate(2px, -2px);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .rows:hover .row:not(:hover) {
+      opacity: 0.55;
+    }
+  }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--muted);
+    font-family: "Fragment Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.6875rem;
+    line-height: 1.25rem;
+    padding: 0.0625rem 0.625rem;
+  }
+
+  /* Scroll-spy nav: the line grows for the active section. */
+  .nav-item .nav-line {
+    width: 2rem;
+    height: 1px;
+    background: var(--faint);
+    transition: width 260ms var(--ease-out), background-color 260ms var(--ease-out);
+  }
+  .nav-item .nav-label {
+    transition: color 260ms var(--ease-out);
+  }
+  .nav-item:hover .nav-line,
+  .nav-item:focus-visible .nav-line,
+  .nav-item[aria-current="true"] .nav-line {
+    width: 4rem;
+    background: var(--ink);
+  }
+  .nav-item:hover .nav-label,
+  .nav-item:focus-visible .nav-label,
+  .nav-item[aria-current="true"] .nav-label {
+    color: var(--ink);
+  }
+  .nav-item[aria-current="true"] .nav-line {
+    background: var(--accent);
+  }
+
+  /* One orchestrated load-in for the identity column. */
+  .rise {
+    animation: rise 620ms var(--ease-out) both;
+    animation-delay: calc(var(--i, 0) * 50ms);
+  }
+  .no-entrance .rise {
+    animation: none;
+  }
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    .rise {
+      animation: none;
+    }
+    .row,
+    .row .row-title,
+    .row .row-arrow,
+    .nav-item .nav-line,
+    .nav-item .nav-label,
+    .text-link {
+      transition: none;
+    }
+  }
+}
